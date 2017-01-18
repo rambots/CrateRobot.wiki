@@ -7,3 +7,4 @@
 7. CANTalon, brake or coast mode?
 8. Work on turn controller
 9. What sets off the PIDController to write data to the PIDOutput? Is it something we have to do or does it happen on PIDController.enable()
+10. Layering in all the complex PID controllers like 254 
